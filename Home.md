@@ -1,1 +1,3 @@
-Welcome to the Inteligencia-Artificial wiki!
+Enunciados de la cátedra. Los ejercicios resueltos se encuentran en el code.
+
+
